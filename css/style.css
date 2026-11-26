@@ -1,0 +1,145 @@
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+                url('../image/photo-1670933493796-abea34938c92.avif') center/cover no-repeat;
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+}
+
+.destination-card {
+    transition: transform .3s ease, box-shadow .3s ease;
+    overflow: hidden;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15) !important;
+}
+
+.destination-card .card-img-top {
+    transition: transform .5s ease;
+}
+
+.destination-card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+.badge-popular {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 1;
+}
+
+/* Homepage enhancements */
+.carousel-caption h5 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, .7);
+}
+
+.carousel-caption p {
+    font-size: 1.15rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, .7);
+}
+
+.service-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #e7f1ff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .3s ease, background-color .3s ease;
+}
+
+.service-icon:hover {
+    transform: scale(1.1) rotate(5deg);
+    background-color: #d0e3ff;
+}
+
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 12px;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: #0d6efd;
+    border-radius: 4px;
+}
+
+.testimonial-card {
+    border-left: 4px solid #0d6efd;
+}
+
+.testimonial-card .stars {
+    color: #ffc107;
+    letter-spacing: 2px;
+}
+
+/* Premium package cards */
+.package-card {
+    transition: transform .3s ease, box-shadow .3s ease;
+    border: none !important;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, .18) !important;
+}
+
+.package-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.package-card .feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1rem;
+}
+
+.package-card .feature-list li {
+    font-size: .9rem;
+    color: #6c757d;
+    padding: .2rem 0;
+}
+
+.package-card .feature-list li i {
+    color: #198754;
+    margin-right: .5rem;
+    width: 1rem;
+}
+
+.package-card .price-tag {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #0d6efd;
+}
+
+.package-card .price-tag small {
+    font-size: .85rem;
+    font-weight: 500;
+    color: #6c757d;
+}
+
+.package-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 1;
+}
+
+.package-card-wrapper {
+    position: relative;
+}
